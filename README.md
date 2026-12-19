@@ -1,13 +1,13 @@
 # Ait Suleiman-Ex — Website
 
-A website in three languages (Arabic, French, English) with a WhatsApp button that floats on the page.
+A website in four languages (Arabic, French, English, Turkish) with a WhatsApp button that floats on the page.
 
 ## Files
 - `index.html` — the page
 - `style.css` — colors and layout (change the colors at the top of the file)
 - `script.js` — the texts in all 3 languages, the WhatsApp number and the popup
 - `images/` — logo and photos
-- `videos/` — your 5 videos (`video1.mp4` … `video5.mp4`) and their cover images (`video1.jpg` …)
+- `videos/` — the presentation video (`presentation.mp4`) and its cover image (`presentation.jpg`)
 
 ## Put it online with GitHub Pages (free)
 1. Create an account at https://github.com (or sign in to yours).
@@ -22,15 +22,18 @@ A website in three languages (Arabic, French, English) with a WhatsApp button th
    `https://YOURUSERNAME.github.io/aitsuleiman-ex/`
 
 ## Change something later
-- **WhatsApp number:** at the top of `script.js` → `WHATSAPP_NUMBER = "212661828085"` (country code, no + and no spaces).
+- **WhatsApp number:** at the top of `script.js` → `WHATSAPP_NUMBER = "212660576239"` (country code, no + and no spaces).
 - **Texts:** in `script.js`, inside `ar`, `fr` and `en`.
 - **Photos:** replace the files in `images/` and keep the **same names**:
   `hero.jpg` (big top photo, wide, about 1920×1080), `gold.jpg`, `silver.jpg`, `copper.jpg`, `iron.jpg` (about 800×600).
   Free photos: https://www.pexels.com or https://unsplash.com (search "mining truck", "gold nuggets", "copper ore"...).
   On GitHub, open the `images` folder → **Add file** → **Upload files** → drop the new photo with the same name → **Commit changes**.
 
-## Add or replace a video
-Put the new `.mp4` in the `videos` folder (keep each file under 25 MB so GitHub's upload page accepts it). In `index.html`, copy one `<video ...>` line in the Videos section and change the file name.
+## Replace the video
+Upload a new file named exactly `presentation.mp4` into the `videos` folder (under 25 MB). To change the cover picture, replace `presentation.jpg`.
+
+## Language
+The site opens in the visitor's phone/browser language (Arabic, French, English or Turkish), and in Arabic for every other language. Texts for each language are in `script.js` (`ar`, `fr`, `en`, `tr`).
 
 ## Your own domain name (optional)
 If you buy a domain (for example `aitsuleiman-ex.com`), add it in **Settings → Pages → Custom domain**, and follow GitHub's instructions for the DNS settings.

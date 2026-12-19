@@ -25,10 +25,10 @@
       </a>
 
       <nav class="nav" id="nav">
-        <a href="#about" data-i18n="nav_about"></a>
-        <a href="#minerals" data-i18n="nav_minerals"></a>
+        <a href="#video" data-i18n="nav_video"></a>
         <a href="#services" data-i18n="nav_services"></a>
-        <a href="#videos" data-i18n="nav_videos"></a>
+        <a href="#minerals" data-i18n="nav_minerals"></a>
+        <a href="#about" data-i18n="nav_about"></a>
         <a href="#contact" data-i18n="nav_contact"></a>
       </nav>
 
@@ -36,6 +36,7 @@
         <button data-lang="ar">ع</button>
         <button data-lang="fr">FR</button>
         <button data-lang="en">EN</button>
+        <button data-lang="tr">TR</button>
       </div>
 
       <button class="menu-btn" id="menuBtn" aria-label="Menu">
@@ -48,7 +49,7 @@
   <section class="hero">
     <div class="hero-bg"></div>
     <div class="container hero-content">
-      <p class="tagline">Des opportunités minières, une valeur durable</p>
+      <p class="tagline" data-i18n="tagline"></p>
       <h1 data-i18n="hero_title"></h1>
       <p class="hero-question" data-i18n="hero_q1"></p>
       <p class="hero-sub" data-i18n="hero_q2"></p>
@@ -57,8 +58,71 @@
           <svg viewBox="0 0 32 32" class="ico"><use href="#wa-icon"/></svg>
           <span data-i18n="cta_whatsapp"></span>
         </a>
-        <a class="btn btn-outline" href="#about" data-i18n="cta_more"></a>
+        <a class="btn btn-outline" href="#video" data-i18n="cta_more"></a>
       </div>
+    </div>
+  </section>
+
+  <!-- ===== Presentation video ===== -->
+  <section class="section section-dark" id="video">
+    <div class="container video-layout">
+      <div class="video-text">
+        <h2 data-i18n="video_title"></h2>
+        <p data-i18n="video_text"></p>
+        <ul class="service-list">
+          <li data-i18n="srv_1"></li>
+          <li data-i18n="srv_2"></li>
+          <li data-i18n="srv_3"></li>
+        </ul>
+        <a class="btn btn-gold wa-link" href="#" target="_blank" rel="noopener">
+          <svg viewBox="0 0 32 32" class="ico"><use href="#wa-icon"/></svg>
+          <span data-i18n="cta_whatsapp"></span>
+        </a>
+      </div>
+      <div class="video-frame" id="videoFrame">
+        <video id="promoVideo" src="videos/presentation.mp4" poster="videos/presentation.jpg" playsinline preload="none"></video>
+        <button class="play-btn" id="playBtn" aria-label="Play">
+          <svg viewBox="0 0 24 24"><path fill="currentColor" d="M8 5v14l11-7z"/></svg>
+        </button>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== Services + Legal ===== -->
+  <section class="section" id="services">
+    <div class="container two-col">
+      <div class="panel panel-green">
+        <div class="panel-icon">🚛</div>
+        <h3 data-i18n="services_title"></h3>
+        <p data-i18n="services_text"></p>
+      </div>
+      <div class="panel panel-gold">
+        <div class="panel-icon">📜</div>
+        <h3 data-i18n="legal_title"></h3>
+        <p data-i18n="legal_text"></p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== Minerals ===== -->
+  <section class="section section-dark" id="minerals">
+    <div class="container">
+      <h2 class="section-title light" data-i18n="minerals_title"></h2>
+      <div class="minerals">
+        <div class="mineral"><img src="images/gold.jpg" alt=""><span data-i18n="m_gold"></span></div>
+        <div class="mineral"><img src="images/silver.jpg" alt=""><span data-i18n="m_silver"></span></div>
+        <div class="mineral"><img src="images/copper.jpg" alt=""><span data-i18n="m_copper"></span></div>
+        <div class="mineral"><img src="images/iron.jpg" alt=""><span data-i18n="m_iron"></span></div>
+      </div>
+      <ul class="mineral-tags">
+        <li data-i18n="m_gold"></li>
+        <li data-i18n="m_silver"></li>
+        <li data-i18n="m_copper"></li>
+        <li data-i18n="m_iron"></li>
+        <li data-i18n="m_manganese"></li>
+        <li data-i18n="m_ironoxide"></li>
+        <li data-i18n="m_other"></li>
+      </ul>
     </div>
   </section>
 
@@ -91,66 +155,6 @@
     </div>
   </section>
 
-  <!-- ===== Minerals ===== -->
-  <section class="section section-dark" id="minerals">
-    <div class="container">
-      <h2 class="section-title light" data-i18n="minerals_title"></h2>
-      <div class="minerals">
-        <div class="mineral"><img src="images/gold.jpg" alt=""><span data-i18n="m_gold"></span></div>
-        <div class="mineral"><img src="images/silver.jpg" alt=""><span data-i18n="m_silver"></span></div>
-        <div class="mineral"><img src="images/copper.jpg" alt=""><span data-i18n="m_copper"></span></div>
-        <div class="mineral"><img src="images/iron.jpg" alt=""><span data-i18n="m_iron"></span></div>
-      </div>
-      <ul class="mineral-tags">
-        <li data-i18n="m_gold"></li>
-        <li data-i18n="m_silver"></li>
-        <li data-i18n="m_copper"></li>
-        <li data-i18n="m_iron"></li>
-        <li data-i18n="m_manganese"></li>
-        <li data-i18n="m_ironoxide"></li>
-        <li data-i18n="m_other"></li>
-      </ul>
-    </div>
-  </section>
-
-  <!-- ===== Services + Legal ===== -->
-  <section class="section" id="services">
-    <div class="container two-col">
-      <div class="panel panel-green">
-        <div class="panel-icon">🚛</div>
-        <h3 data-i18n="services_title"></h3>
-        <p data-i18n="services_text"></p>
-        <ul class="service-list">
-          <li data-i18n="srv_1"></li>
-          <li data-i18n="srv_2"></li>
-          <li data-i18n="srv_3"></li>
-        </ul>
-      </div>
-      <div class="panel panel-gold">
-        <div class="panel-icon">📜</div>
-        <h3 data-i18n="legal_title"></h3>
-        <p data-i18n="legal_text"></p>
-      </div>
-    </div>
-  </section>
-
-  <!-- ===== Videos ===== -->
-  <section class="section section-dark" id="videos">
-    <div class="container">
-      <h2 class="section-title light" data-i18n="videos_title"></h2>
-      <p class="videos-sub" data-i18n="videos_sub"></p>
-      <div class="video-wide">
-        <video src="videos/video5.mp4" poster="videos/video5.jpg" controls playsinline preload="none"></video>
-      </div>
-      <div class="video-grid">
-        <video src="videos/video1.mp4" poster="videos/video1.jpg" controls playsinline preload="none"></video>
-        <video src="videos/video2.mp4" poster="videos/video2.jpg" controls playsinline preload="none"></video>
-        <video src="videos/video3.mp4" poster="videos/video3.jpg" controls playsinline preload="none"></video>
-        <video src="videos/video4.mp4" poster="videos/video4.jpg" controls playsinline preload="none"></video>
-      </div>
-    </div>
-  </section>
-
   <!-- ===== Contact ===== -->
   <section class="section contact" id="contact">
     <div class="container contact-inner">
@@ -160,12 +164,12 @@
         <a class="contact-item wa-link" href="#" target="_blank" rel="noopener">
           <svg viewBox="0 0 32 32" class="ico big"><use href="#wa-icon"/></svg>
           <span class="label">WhatsApp</span>
-          <span class="value" dir="ltr">0661 828085</span>
+          <span class="value" dir="ltr">0660 576239</span>
         </a>
-        <a class="contact-item" href="tel:+212661828085">
+        <a class="contact-item" href="tel:+212660576239">
           <span class="big-emoji">📞</span>
           <span class="label" data-i18n="phone"></span>
-          <span class="value" dir="ltr">+212 661 828085</span>
+          <span class="value" dir="ltr">+212 660 576239</span>
         </a>
         <a class="contact-item" href="mailto:Aitsuleimanahmed@gmail.com">
           <span class="big-emoji">✉️</span>
